@@ -44,12 +44,8 @@ Supports exploration of housing co-operative options using station accessibility
 * Sectors with higher entry and exit rates may indicate active business movement, but also potential instability. Comparing these sectors with survival rates helps identify where co-operative collaboration may be worth further exploration.
 * For employability partnerships, the strongest opportunities are not only based on sector alignment, but also on practical accessibility. Co-operatives closer to Macquarie University or aligned innovation precincts are easier to consider for internships, projects, volunteering, and industry engagement.
 * For housing co-operatives, location alone is not enough. Station distance, housing stress, rental vacancy, and liveability indicators together provide a clearer view of whether an area may be practical for renters.
-* Across all personas, the dashboard helps stakeholders narrow down areas or organisations for further investigation instead of making automatic recommendations.
+* Across all personas, the dashboard helps stakeholders narrow down areas or organisations for further investigation.
 
 ## Tools & Skills
 
 Power BI, Excel, data cleaning, geospatial mapping, interactive filtering, stakeholder analysis, data storytelling, and responsible visualisation.
-
-## Portfolio Note
-
-This project uses public data and is presented as an academic/client-style analytics portfolio project.
